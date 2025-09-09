@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Min Personliga Hemsida</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --card: #1a1a1a;
+      --text: #ffffff;
+      --accent: #4f8cff;
+      --muted: #a1a1a1;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    h1, h2 { color: var(--accent); margin: 0 0 12px; }
+    p { margin: 0 0 12px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 760px) {
+      .grid { grid-template-columns: 1fr 2fr; }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      padding: 20px;
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+    }
+
+    .avatar {
+      width: 100%;
+      max-width: 220px;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      display: block;
+      margin: 0 auto 14px;
+    }
+    .muted { color: var(--muted); }
+
+    ul { padding-left: 18px; margin: 8px 0 0; }
+    li { margin: 6px 0; }
+
+    .footer {
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Välkommen till min hemsida! 👋</h1>
+      <p class="muted">En personlig sida byggd i HTML & CSS med mörkt tema.</p>
+    </header>
+
+    <main class="grid">
+      <section class="card" aria-labelledby="sektion-bild">
+        <h2 id="sektion-bild">Om mig 🙂</h2>
+        <p>
+          Hej! Jag heter <strong>Ayoub</strong>. Jag bor i <strong>Eskilstuna 🏙️</strong> och på fritiden tycker jag allra mest om att spela fotboll ⚽ med mina vänner. Det ger mig både glädje, motion och en chans att umgås.
+        </p>
+      </section>
+
+      <section class="card" aria-labelledby="sektion-beskrivning">
+        <h2 id="sektion-beskrivning">Lite mer om mig 🌟</h2>
+        <p>
+          Jag är en social och nyfiken person som gillar att upptäcka nya saker. Min favoritfilm just nu är <strong>Warfear 🎬</strong>, eftersom jag gillar spännande berättelser. Musik betyder också mycket för mig och min favoritartist är <strong>Gaboro 🎵</strong>. När det gäller mat så finns det inget som slår en riktigt god <strong>taco-kväll 🌮</strong>!
+        </p>
+
+        <h2>Mina förkunskaper 📚</h2>
+        <p>
+            <img src="image (1).webp"
+          Jag är fortfarande ny inom webbutveckling och programmering 💻, så jag har inte så mycket erfarenhet ännu. Men jag är väldigt motiverad att lära mig mer och vill steg för steg bli bättre.
+        </p>
+
+        <h3>Vad jag vill lära mig 🚀</h3>
+        <p>
+          Mitt mål är att lära mig allt jag kan om programmering och hur man bygger moderna webbplatser och appar 📱. Jag vill förstå grunderna i <strong>JavaScript ✨</strong> och andra viktiga programmeringsspråk, och sedan kunna skapa egna projekt och idéer.
+        </p>
+        <ul>
+          <li>Programmeringens grunder 🔤</li>
+          <li>JavaScript och andra språk 🖥️</li>
+          <li>Hur man bygger appar och hemsidor 🌐</li>
+        </ul>
+
+        <h3>Länkar 🔗</h3>
+        <p>
+          <a href="https://www.instagram.com/kalasdirektuf/" target="_blank" rel="noopener">Min Instagram 📸</a>
+        </p>
+      </section>
+    </main>
+
+    <section class="card" aria-labelledby="sektion-favoriter" style="margin-top:20px;">
+      <h2 id="sektion-favoriter">Mina favoriter ❤️</h2>
+      <ul>
+        <li><strong>Artist:</strong> Gaboro 🎶</li>
+        <li><strong>Mat:</strong> Tacos 🌮</li>
+        <li><strong>Film:</strong> Warfear 🎥</li>
+        <li><strong>Plats:</strong> Spanien, Madrid 🇪🇸</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Ayoub. Byggd i Visual Studio Code 🖊️</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
